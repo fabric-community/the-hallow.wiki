@@ -5,6 +5,7 @@ The Hallow, as a community project, has had *many* people contribute to its crea
 * Zundrel
 * vini2003
 * Draylar
+* Valoeghese
 * emilyploszaj
 * Wtoll
 * Virtuoel
