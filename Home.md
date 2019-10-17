@@ -1,6 +1,6 @@
 Welcome to The Hallow wiki!
 
-The Hallow is a Minecraft mod made by the Fabric Mod Loader modding community. Originally a Halloween themed Hacktoberfest project called 'Spooky Time', it has since become a more refined horror themed mod and one of the biggest mods available for the Fabric mod loader.
+The Hallow is a Minecraft mod made by the Fabric Mod Loader modding community. Originally a Halloween themed Hacktoberfest project called 'Spooky Time', it has since become a more refined horror themed mod and one of the biggest mods available for Fabric.
 
 [[Many people|Contributors]] have contributed to the project, and anyone is welcome to join in! Contributions and PRs are always welcome.
 
