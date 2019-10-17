@@ -8,6 +8,7 @@ The Hallow, as a community project, has had *many* people contribute to its crea
 * Valoeghese
 * emilyploszaj
 * Wtoll
+* Juuxel
 * Virtuoel
 * Yanis48
 * indi-code
