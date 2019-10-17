@@ -15,6 +15,7 @@ The Hallow, as a community project, has had *many* people contribute to its crea
 * i509VCB
 * liach
 * Boundarybreaker
+* vronc
 
 # Texture Artists
 * MoonlitLamps
