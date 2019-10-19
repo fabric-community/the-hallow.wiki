@@ -19,9 +19,11 @@ The Hallow, as a community project, has had *many* people contribute to its crea
 
 # Texture Artists
 * MoonlitLamps
+* Arobazzz
 
 # Modelers
 * MoonlitLamps
+* Arobazzz
 * Shnupbups
 
 # Translators
